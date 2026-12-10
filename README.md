@@ -1,2 +1,1 @@
-# noor-builds
-Public download host for Noor test builds. No source.
+"# Noor test builds\n\nDownload host for Noor Android test builds. This repository contains no source code.\n\nEvery build here is an installable test build. Assets are signed with a per-run Android debug key, so a new build replaces the previous test copy: uninstall the earlier one first. Package com.noor.noor.flutter. These builds never touch the real Noor app (com.noor.noor) or its data."
